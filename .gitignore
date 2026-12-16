@@ -1,0 +1,9 @@
+build/
+uploads/
+data/*
+!data/locations.txt
+*.obj
+*.exe
+.vs/
+*.pdb
+*.log
