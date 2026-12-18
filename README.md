@@ -16,7 +16,15 @@ Students can browse lost and found reports, filter by location and category, mes
 3. Double-click START.cmd and leave its console open. The first launch compiles the server.
 4. Visit http://127.0.0.1:8792/ if the browser does not open. Press Ctrl+C in the console to stop.
 
-The database starts empty. Use separate regular and private browser windows to register two test accounts on the same machine. Use test information only. This is a local classroom application. Student status is not verified by the university.
+## Classroom examples
+
+A fresh download opens with 10 sample reports and photos. These are practice scenarios, not verified campus incidents. The photos come from the project team's supplied collection. The two charger reports are a matching example.
+
+To try both sides on one laptop, sign in as owner@example.invalid in a regular window and finder@example.invalid in a private window. The shared classroom password for both is ClassDemo26. Anyone using this copy can access those two example accounts. Keep real information out of their chats.
+
+Existing installations keep their records. To see the examples on another laptop, extract the latest ZIP into a new empty folder, stop any older EVORA server with Ctrl+C and run START.cmd in the new folder. Each copy saves changes locally. To start empty, remove the examples folder before the first launch.
+
+ Use test information only. This is a local classroom application. Student status is not verified by the university.
 
 ## Demo and tests
 

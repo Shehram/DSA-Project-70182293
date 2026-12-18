@@ -35,12 +35,42 @@ string digest(string password, string salt)
     require(status == 0);
     return Json::binary(vector<uint8_t>(key, key + 32)).dump();
 }
+void save(const Json &d);
 Json load()
 {
     fs::create_directories("data");
     fs::create_directories("uploads");
     if (!fs::exists("data/records.txt"))
-        return Json::parse(R"({"next":1,"users":[],"items":[],"claims":[],"notes":[],"history":[]})");
+    {
+        Json first = Json::parse(R"({"next":1,"users":[],"items":[],"claims":[],"notes":[],"history":[]})");
+        if (!fs::exists("examples/reports.json"))
+            return first;
+
+        // Only a new local installation receives these classroom examples.
+        ifstream examples("examples/reports.json");
+        first["items"] = Json::parse(examples);
+        for (const Json &report : first["items"])
+        {
+            int id = report.at("id");
+            if (id >= first["next"])
+                first["next"] = id + 1;
+            for (string name : report.at("images"))
+            {
+                require(regex_match(name, regex("[a-f0-9]{48}[.]jpg")), "Invalid example filename.");
+                fs::copy_file(fs::path("examples") / name, fs::path("uploads") / name,
+                              fs::copy_options::skip_existing);
+            }
+        }
+        for (string role : {"owner", "finder"})
+        {
+            string salt = token();
+            first["users"].push_back({{"id", role == "owner" ? 1 : 2}, {"name", "Demo " + role},
+                                      {"email", role + "@example.invalid"}, {"sap", ""},
+                                      {"salt", salt}, {"hash", digest("ClassDemo26", salt)}});
+        }
+        save(first);
+        return first;
+    }
     ifstream file("data/records.txt");
     Json d = Json::parse(file);
     for (string k : {"users", "items", "claims", "notes", "history"})

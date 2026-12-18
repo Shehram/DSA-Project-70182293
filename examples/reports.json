@@ -1,0 +1,192 @@
+[
+  {
+    "id": 40,
+    "owner": 1,
+    "type": "Lost",
+    "name": "Charcoal backpack",
+    "category": "Bags",
+    "location": "CS",
+    "exact": "Outside the lab",
+    "colour": "Charcoal",
+    "brand": "",
+    "description": "Dark grey backpack with a vertical front zip and a small round patch. I left it under a chair outside the lab.",
+    "date": "2026-12-16",
+    "time": "17:10",
+    "created": 1797424800,
+    "status": "Open",
+    "images": [
+      "7aaafa07feff34d05111f5a23453f93bbf50241479306235.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "owner": 2,
+    "type": "Found",
+    "name": "Green water bottle",
+    "category": "Water Bottles",
+    "location": "Library",
+    "exact": "Window seats",
+    "colour": "Green",
+    "brand": "",
+    "description": "Found a green sports bottle by the window seats. It has a large loop on its lid and a wrist strap.",
+    "date": "2026-12-16",
+    "time": "11:25",
+    "created": 1797404100,
+    "status": "Open",
+    "images": [
+      "431a775014a6cb009c95a187f031b542b7d407cd8ee9d296.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "owner": 2,
+    "type": "Found",
+    "name": "Black smartwatch",
+    "category": "Watches",
+    "location": "Indoor Sports Hall",
+    "exact": "Beside the benches",
+    "colour": "Black",
+    "brand": "",
+    "description": "Found a rectangular black watch with a black strap and scratches on the screen. Please describe the watch face.",
+    "date": "2026-12-15",
+    "time": "09:45",
+    "created": 1797311700,
+    "status": "Open",
+    "images": [
+      "740acbd08e9057f50f3cc0f23abbf6277fb69372691d87fa.jpg"
+    ]
+  },
+  {
+    "id": 36,
+    "owner": 2,
+    "type": "Found",
+    "name": "Butterfly spiral notebook",
+    "category": "Books & Notebooks",
+    "location": "IT",
+    "exact": "Back row",
+    "colour": "Multicolour",
+    "brand": "",
+    "description": "Found a School Mart spiral register with butterflies and coloured paint splashes on the cover. Which subject is it for?",
+    "date": "2026-12-14",
+    "time": "16:20",
+    "created": 1797249000,
+    "status": "Open",
+    "images": [
+      "e4b1804189a0a1db40beaceac9f345c880552bc9e272a48e.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "owner": 1,
+    "type": "Lost",
+    "name": "Black reading glasses",
+    "category": "Eyeglasses",
+    "location": "Parking",
+    "exact": "Bike parking",
+    "colour": "Black",
+    "brand": "",
+    "description": "I lost my black, round-frame glasses near bike parking. They were not in a case.",
+    "date": "2026-12-13",
+    "time": "17:10",
+    "created": 1797165600,
+    "status": "Open",
+    "images": [
+      "5f3143624023e4794cf77d87c56048c1b83e5910c32d4495.jpg"
+    ]
+  },
+  {
+    "id": 31,
+    "owner": 2,
+    "type": "Found",
+    "name": "Black earbud case",
+    "category": "Earbuds & Headphones",
+    "location": "AHS",
+    "exact": "Ground floor",
+    "colour": "Black",
+    "brand": "",
+    "description": "Found a glossy black charging case with a red band around it on a ground floor desk.",
+    "date": "2026-12-12",
+    "time": "09:45",
+    "created": 1797052500,
+    "status": "Open",
+    "images": [
+      "f5dec6246cc458d22694283b79943b61a142bb8e0b09a89c.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "owner": 2,
+    "type": "Found",
+    "name": "Brown handbag",
+    "category": "Bags",
+    "location": "SOCA",
+    "exact": "Outside the studio",
+    "colour": "Brown",
+    "brand": "",
+    "description": "Found this brown handbag with two handles beside a wooden desk. Please describe what is inside.",
+    "date": "2026-12-11",
+    "time": "10:35",
+    "created": 1796969100,
+    "status": "Open",
+    "images": [
+      "490158b2acc9dfc2562640ca4e0c1fc68086d17788b978a1.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "owner": 2,
+    "type": "Found",
+    "name": "Light purple iPhone",
+    "category": "Mobile Phones",
+    "location": "Courtyard",
+    "exact": "Near the benches",
+    "colour": "Purple",
+    "brand": "Apple",
+    "description": "Found a light purple iPhone with three rear cameras near the benches. The owner can unlock it at handover.",
+    "date": "2026-12-10",
+    "time": "11:25",
+    "created": 1796885700,
+    "status": "Open",
+    "images": [
+      "b5f18eb22e04938d92e60809328fd647cd19d02d100ec4ec.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "owner": 2,
+    "type": "Found",
+    "name": "White phone charger",
+    "category": "Chargers",
+    "location": "Library",
+    "exact": "Study table",
+    "colour": "White",
+    "brand": "",
+    "description": "Found a white wall adapter with folding pins and a charging cable on the study table.",
+    "date": "2026-12-07",
+    "time": "17:10",
+    "created": 1796647200,
+    "status": "Returned",
+    "images": [
+      "0da05fdbf9188ddfc3e13a4575c33ead302f1e18fe95299b.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "owner": 1,
+    "type": "Lost",
+    "name": "White phone charger",
+    "category": "Chargers",
+    "location": "Library",
+    "exact": "Near a charging point",
+    "colour": "White",
+    "brand": "",
+    "description": "I forgot my white folding plug and charging cable near the library socket.",
+    "date": "2026-12-07",
+    "time": "11:25",
+    "created": 1796626500,
+    "status": "Returned",
+    "images": [
+      "540b27a0d780cf8f50156c67028e8754d131d3c2f14e98d2.jpg"
+    ]
+  }
+]
