@@ -18,7 +18,7 @@ Students can browse lost and found reports, filter by location and category, mes
 
 ## Classroom examples
 
-A fresh download opens with 10 sample reports and photos. These are practice scenarios, not verified campus incidents. The photos come from the project team's supplied collection. The two charger reports are a matching example.
+A fresh download opens with 16 sample reports and photos. These are practice scenarios, not verified campus incidents. The photos come from the project team's supplied collection. The two charger reports show a completed return.
 
 To try both sides on one laptop, sign in as owner@example.invalid in a regular window and finder@example.invalid in a private window. The shared classroom password for both is ClassDemo26. Anyone using this copy can access those two example accounts. Keep real information out of their chats.
 
